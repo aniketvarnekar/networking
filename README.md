@@ -77,10 +77,6 @@ This keeps each module focused, complete, and reviewable before moving on — ra
 | 09 | [Network Security](09-network-security/) | ✅ Complete | Cryptography principles, integrity/authentication, TLS, IPsec, firewalls/IDS |
 | 10 | [Interview Preparation](10-interview-preparation/) | ✅ Complete | Consolidated interview questions and network-design scenario walkthroughs |
 
-## Companion References (grow with every module)
-
-- **[interview-questions.md](interview-questions.md)** — consolidated interview Q&A across all modules
-
 ## How to read this course
 
 1. Go in order. Module 3 assumes Module 2. Module 5 assumes Modules 1–4.
