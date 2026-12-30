@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 312" width="920" height="312" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">One IP address, many ports</title>
+  <desc id="d">Packets arrive at one server. Port 22 leads to the SSH server, port 443 to the web server and port 5432 to the database.</desc>
+  <rect x="0.5" y="0.5" width="919" height="311" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">One IP address, many ports</text>
+  <rect x="470" y="60" width="410" height="230" rx="12" fill="#f7fdf9" stroke="#afb8c1" stroke-dasharray="6 4"/>
+  <text x="675" y="84" font-size="14" fill="#57606a" text-anchor="middle" font-weight="600">One server: 203.0.113.80</text>
+  <rect x="55.0" y="148.0" width="130" height="54" rx="8" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="120" y="173" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Internet</text>
+  <text x="120" y="190" font-size="11" fill="#57606a" text-anchor="middle" font-weight="400">packets arrive</text>
+  <path d="M187 175 C300 175 300 122 440 122" fill="none" stroke="#6d28d9" stroke-width="2"/>
+  <path d="M432 117 l8 5 l-8 5" fill="none" stroke="#6d28d9" stroke-width="2"/>
+  <rect x="446" y="103" width="64" height="38" rx="4" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="478" y="128" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">22</text>
+  <line x1="510" y1="122" x2="600" y2="122" stroke="#6d28d9" stroke-width="2" />
+  <rect x="600.0" y="99.0" width="240" height="46" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="720" y="120" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">SSH server</text>
+  <text x="720" y="137" font-size="11" fill="#57606a" text-anchor="middle" font-weight="400">remote login</text>
+  <path d="M187 175 C300 175 300 184 440 184" fill="none" stroke="#15803d" stroke-width="2"/>
+  <path d="M432 179 l8 5 l-8 5" fill="none" stroke="#15803d" stroke-width="2"/>
+  <rect x="446" y="165" width="64" height="38" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="478" y="190" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">443</text>
+  <line x1="510" y1="184" x2="600" y2="184" stroke="#15803d" stroke-width="2" />
+  <rect x="600.0" y="161.0" width="240" height="46" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="720" y="182" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Web server</text>
+  <text x="720" y="199" font-size="11" fill="#57606a" text-anchor="middle" font-weight="400">web pages</text>
+  <path d="M187 175 C300 175 300 246 440 246" fill="none" stroke="#b45309" stroke-width="2"/>
+  <path d="M432 241 l8 5 l-8 5" fill="none" stroke="#b45309" stroke-width="2"/>
+  <rect x="446" y="227" width="64" height="38" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="478" y="252" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">5432</text>
+  <line x1="510" y1="246" x2="600" y2="246" stroke="#b45309" stroke-width="2" />
+  <rect x="600.0" y="223.0" width="240" height="46" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="720" y="244" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Database</text>
+  <text x="720" y="261" font-size="11" fill="#57606a" text-anchor="middle" font-weight="400">stored data</text>
+  <text x="330" y="268" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">The destination port decides</text>
+  <text x="330" y="285" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">which program gets the data</text>
+</svg>

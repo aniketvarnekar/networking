@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 276" width="920" height="276" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Six files over one connection</title>
+  <desc id="d">With HTTP/1.1, files are sent one at a time, so four files wait behind slow file B. With HTTP/2, file B is split into pieces and the other files are sent in between.</desc>
+  <rect x="0.5" y="0.5" width="919" height="275" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">Six files over one connection</text>
+  <text x="40" y="74" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">HTTP/1.1: one at a time</text>
+  <rect x="40" y="86" width="60" height="38" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="70.0" y="110" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">A</text>
+  <rect x="104" y="86" width="360" height="38" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="284.0" y="110" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">B (slow)</text>
+  <rect x="468" y="86" width="60" height="38" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="498.0" y="110" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">C</text>
+  <rect x="532" y="86" width="60" height="38" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="562.0" y="110" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">D</text>
+  <rect x="596" y="86" width="60" height="38" rx="4" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="626.0" y="110" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">E</text>
+  <rect x="660" y="86" width="60" height="38" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="690.0" y="110" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">F</text>
+  <text x="40" y="146" font-size="14" fill="#57606a" text-anchor="start" font-weight="400">C, D, E and F are ready, but have to wait for B.</text>
+  <text x="40" y="180" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">HTTP/2: mixed together</text>
+  <rect x="40" y="192" width="58" height="38" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="69.0" y="216" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">A</text>
+  <rect x="102" y="192" width="58" height="38" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="131.0" y="216" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">B</text>
+  <rect x="164" y="192" width="58" height="38" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="193.0" y="216" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">C</text>
+  <rect x="226" y="192" width="58" height="38" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="255.0" y="216" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">D</text>
+  <rect x="288" y="192" width="58" height="38" rx="4" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="317.0" y="216" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">E</text>
+  <rect x="350" y="192" width="58" height="38" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="379.0" y="216" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">F</text>
+  <rect x="412" y="192" width="58" height="38" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="441.0" y="216" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">B</text>
+  <rect x="474" y="192" width="58" height="38" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="503.0" y="216" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">B</text>
+  <rect x="536" y="192" width="58" height="38" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="565.0" y="216" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">B</text>
+  <rect x="598" y="192" width="58" height="38" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="627.0" y="216" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">B</text>
+  <rect x="660" y="192" width="58" height="38" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="689.0" y="216" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">B</text>
+  <text x="40" y="252" font-size="14" fill="#57606a" text-anchor="start" font-weight="400">B is sent in small pieces, with the others in between.</text>
+</svg>

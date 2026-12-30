@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 538" width="920" height="538" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">The TCP header</title>
+  <desc id="d">A map of the TCP header, 32 bits per row. The sequence number, acknowledgment number and flags fields are highlighted. A zoomed strip shows the eight flags: CWR, ECE, URG, ACK, PSH, RST, SYN and FIN.</desc>
+  <rect x="0.5" y="0.5" width="919" height="537" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="44" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">The TCP header</text>
+  <text x="44" y="58" font-size="14" fill="#57606a" text-anchor="start" font-weight="400">Each row is 32 bits (4 bytes) wide. Coloured fields do the work in the handshake.</text>
+  <text x="47" y="84" font-size="11" fill="#57606a" text-anchor="start" font-weight="400">bit 0</text>
+  <text x="255" y="84" font-size="11" fill="#57606a" text-anchor="start" font-weight="400">bit 8</text>
+  <text x="463" y="84" font-size="11" fill="#57606a" text-anchor="start" font-weight="400">bit 16</text>
+  <text x="671" y="84" font-size="11" fill="#57606a" text-anchor="start" font-weight="400">bit 24</text>
+  <text x="876" y="84" font-size="11" fill="#57606a" text-anchor="end" font-weight="400">bit 31</text>
+  <rect x="44" y="92" width="416" height="52" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="252.0" y="115" font-size="15" fill="#57606a" text-anchor="middle" font-weight="400">Source port</text>
+  <text x="252.0" y="133" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">16 bits</text>
+  <rect x="460" y="92" width="416" height="52" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="668.0" y="115" font-size="15" fill="#57606a" text-anchor="middle" font-weight="400">Destination port</text>
+  <text x="668.0" y="133" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">16 bits</text>
+  <rect x="44" y="144" width="832" height="52" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="460.0" y="167" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">Sequence number</text>
+  <text x="460.0" y="185" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">32 bits: the number of the first byte in this segment</text>
+  <rect x="44" y="196" width="832" height="52" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="460.0" y="219" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">Acknowledgment number</text>
+  <text x="460.0" y="237" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">32 bits: the next byte I expect from you</text>
+  <rect x="44" y="248" width="104" height="52" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="96.0" y="271" font-size="15" fill="#57606a" text-anchor="middle" font-weight="400">Offset</text>
+  <text x="96.0" y="289" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">4 bits</text>
+  <rect x="148" y="248" width="104" height="52" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="200.0" y="271" font-size="15" fill="#57606a" text-anchor="middle" font-weight="400">Reserved</text>
+  <text x="200.0" y="289" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">4 bits</text>
+  <rect x="252" y="248" width="208" height="52" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="356.0" y="271" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">Flags</text>
+  <text x="356.0" y="289" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">8 bits</text>
+  <rect x="460" y="248" width="416" height="52" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="668.0" y="271" font-size="15" fill="#57606a" text-anchor="middle" font-weight="400">Window size</text>
+  <text x="668.0" y="289" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">16 bits</text>
+  <rect x="44" y="300" width="416" height="52" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="252.0" y="323" font-size="15" fill="#57606a" text-anchor="middle" font-weight="400">Checksum</text>
+  <text x="252.0" y="341" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">16 bits</text>
+  <rect x="460" y="300" width="416" height="52" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="668.0" y="323" font-size="15" fill="#57606a" text-anchor="middle" font-weight="400">Urgent pointer</text>
+  <text x="668.0" y="341" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">16 bits</text>
+  <rect x="44" y="352" width="832" height="52" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="460.0" y="375" font-size="15" fill="#57606a" text-anchor="middle" font-weight="400">Options (if any)</text>
+  <text x="460.0" y="393" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">0 to 40 bytes: the SYN and SYN-ACK use these to agree on settings</text>
+  <text x="44" y="444" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">The eight flags, zoomed in</text>
+  <text x="876" y="444" font-size="13" fill="#57606a" text-anchor="end" font-weight="400">each one is a single bit: 1 = on, 0 = off</text>
+  <rect x="44" y="460" width="104" height="54" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="96.0" y="483" font-size="16" fill="#57606a" text-anchor="middle" font-weight="400">CWR</text>
+  <text x="96.0" y="502" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">congestion</text>
+  <rect x="148" y="460" width="104" height="54" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="200.0" y="483" font-size="16" fill="#57606a" text-anchor="middle" font-weight="400">ECE</text>
+  <text x="200.0" y="502" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">congestion</text>
+  <rect x="252" y="460" width="104" height="54" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="304.0" y="483" font-size="16" fill="#57606a" text-anchor="middle" font-weight="400">URG</text>
+  <text x="304.0" y="502" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">urgent data</text>
+  <rect x="356" y="460" width="104" height="54" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="408.0" y="483" font-size="16" fill="#1f2328" text-anchor="middle" font-weight="700">ACK</text>
+  <text x="408.0" y="502" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">"I got it"</text>
+  <rect x="460" y="460" width="104" height="54" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="512.0" y="483" font-size="16" fill="#57606a" text-anchor="middle" font-weight="400">PSH</text>
+  <text x="512.0" y="502" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">deliver now</text>
+  <rect x="564" y="460" width="104" height="54" rx="0" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="616.0" y="483" font-size="16" fill="#1f2328" text-anchor="middle" font-weight="700">RST</text>
+  <text x="616.0" y="502" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">"Go away"</text>
+  <rect x="668" y="460" width="104" height="54" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="720.0" y="483" font-size="16" fill="#1f2328" text-anchor="middle" font-weight="700">SYN</text>
+  <text x="720.0" y="502" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">"Let us start"</text>
+  <rect x="772" y="460" width="104" height="54" rx="0" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="824.0" y="483" font-size="16" fill="#1f2328" text-anchor="middle" font-weight="700">FIN</text>
+  <text x="824.0" y="502" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">"I am done"</text>
+</svg>

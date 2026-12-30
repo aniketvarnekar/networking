@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 316" width="920" height="316" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Channels on the 2.4 GHz band</title>
+  <desc id="d">Channels 1, 6 and 11 sit side by side without overlapping. Channel 3 overlaps both channel 1 and channel 6.</desc>
+  <rect x="0.5" y="0.5" width="919" height="315" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">Channels on the 2.4 GHz band</text>
+  <text x="40" y="58" font-size="14" fill="#57606a" text-anchor="start" font-weight="400">Channels 1, 6 and 11 do not overlap. Channel 3 interferes with both 1 and 6.</text>
+  <path d="M90.8 250 C104.8 64 284.8 64 298.8 250 Z" fill="#dbeafe" fill-opacity="0.75" stroke="#2563eb" stroke-width="2"/>
+  <text x="194.8" y="100" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="700">Channel 1</text>
+  <path d="M350.8 250 C364.8 64 544.8 64 558.8 250 Z" fill="#dcfce7" fill-opacity="0.75" stroke="#15803d" stroke-width="2"/>
+  <text x="454.8" y="100" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="700">Channel 6</text>
+  <path d="M610.8 250 C624.8 64 804.8 64 818.8 250 Z" fill="#ede9fe" fill-opacity="0.75" stroke="#6d28d9" stroke-width="2"/>
+  <text x="714.8" y="100" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="700">Channel 11</text>
+  <path d="M194.8 250 C208.8 124 388.8 124 402.8 250 Z" fill="#fee2e2" fill-opacity="0.75" stroke="#b91c1c" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="298.8" y="185" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="700">Channel 3</text>
+  <line x1="50" y1="250" x2="880" y2="250" stroke="#1f2328" stroke-width="1.5" />
+  <line x1="194.8" y1="250" x2="194.8" y2="256" stroke="#1f2328" stroke-width="1.5" />
+  <text x="194.8" y="272" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">1</text>
+  <line x1="246.8" y1="250" x2="246.8" y2="256" stroke="#1f2328" stroke-width="1.5" />
+  <text x="246.8" y="272" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">2</text>
+  <line x1="298.8" y1="250" x2="298.8" y2="256" stroke="#1f2328" stroke-width="1.5" />
+  <text x="298.8" y="272" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">3</text>
+  <line x1="350.8" y1="250" x2="350.8" y2="256" stroke="#1f2328" stroke-width="1.5" />
+  <text x="350.8" y="272" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">4</text>
+  <line x1="402.8" y1="250" x2="402.8" y2="256" stroke="#1f2328" stroke-width="1.5" />
+  <text x="402.8" y="272" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">5</text>
+  <line x1="454.8" y1="250" x2="454.8" y2="256" stroke="#1f2328" stroke-width="1.5" />
+  <text x="454.8" y="272" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">6</text>
+  <line x1="506.8" y1="250" x2="506.8" y2="256" stroke="#1f2328" stroke-width="1.5" />
+  <text x="506.8" y="272" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">7</text>
+  <line x1="558.8" y1="250" x2="558.8" y2="256" stroke="#1f2328" stroke-width="1.5" />
+  <text x="558.8" y="272" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">8</text>
+  <line x1="610.8" y1="250" x2="610.8" y2="256" stroke="#1f2328" stroke-width="1.5" />
+  <text x="610.8" y="272" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">9</text>
+  <line x1="662.8" y1="250" x2="662.8" y2="256" stroke="#1f2328" stroke-width="1.5" />
+  <text x="662.8" y="272" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">10</text>
+  <line x1="714.8" y1="250" x2="714.8" y2="256" stroke="#1f2328" stroke-width="1.5" />
+  <text x="714.8" y="272" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">11</text>
+  <line x1="766.8" y1="250" x2="766.8" y2="256" stroke="#1f2328" stroke-width="1.5" />
+  <text x="766.8" y="272" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">12</text>
+  <line x1="818.8" y1="250" x2="818.8" y2="256" stroke="#1f2328" stroke-width="1.5" />
+  <text x="818.8" y="272" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">13</text>
+  <text x="460" y="296" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">Channel number (each step is 5 MHz, but a signal is about 20 MHz wide)</text>
+</svg>

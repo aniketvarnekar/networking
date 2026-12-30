@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 406" width="920" height="406" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">The Wireshark window</title>
+  <desc id="d">A display filter bar at the top, then the packet list with one line per packet, the packet details with one line per layer, and the raw bytes at the bottom.</desc>
+  <rect x="0.5" y="0.5" width="919" height="405" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">The Wireshark window</text>
+  <rect x="40" y="56" width="560" height="330" rx="8" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <rect x="52" y="68" width="536" height="30" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="64" y="88" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400">tcp.port == 80</text>
+  <rect x="52" y="108" width="536" height="24" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1"/>
+  <text x="62" y="125" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="700">No.</text>
+  <text x="110" y="125" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="700">Source</text>
+  <text x="250" y="125" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="700">Destination</text>
+  <text x="400" y="125" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="700">Info</text>
+  <rect x="52" y="132" width="536" height="24" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1"/>
+  <text x="62" y="149" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="400">5</text>
+  <text x="110" y="149" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="400">192.168.1.20</text>
+  <text x="250" y="149" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="400">203.0.113.80</text>
+  <text x="400" y="149" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="400">SYN</text>
+  <rect x="52" y="156" width="536" height="24" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1"/>
+  <text x="62" y="173" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="400">6</text>
+  <text x="110" y="173" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="400">203.0.113.80</text>
+  <text x="250" y="173" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="400">192.168.1.20</text>
+  <text x="400" y="173" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="400">SYN, ACK</text>
+  <rect x="52" y="180" width="536" height="24" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1"/>
+  <text x="62" y="197" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="400">7</text>
+  <text x="110" y="197" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="400">192.168.1.20</text>
+  <text x="250" y="197" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="400">203.0.113.80</text>
+  <text x="400" y="197" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="400">ACK</text>
+  <rect x="52" y="204" width="536" height="24" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="62" y="221" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="400">8</text>
+  <text x="110" y="221" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="400">192.168.1.20</text>
+  <text x="250" y="221" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="400">203.0.113.80</text>
+  <text x="400" y="221" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="400">GET / HTTP/1.1</text>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="64" y="256" font-size="12" fill="#1f2328" text-anchor="start" font-weight="400">> Ethernet II</text>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="64" y="275" font-size="12" fill="#1f2328" text-anchor="start" font-weight="400">> Internet Protocol Version 4</text>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="64" y="294" font-size="12" fill="#1f2328" text-anchor="start" font-weight="400">> Transmission Control Protocol</text>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="64" y="313" font-size="12" fill="#1f2328" text-anchor="start" font-weight="400">v Hypertext Transfer Protocol</text>
+  <rect x="52" y="238" width="536" height="82" rx="0" fill="none" stroke="#b45309" stroke-width="1"/>
+  <rect x="52" y="328" width="536" height="48" rx="0" fill="#ede9fe" stroke="#6d28d9" stroke-width="1"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="64" y="348" font-size="12" fill="#1f2328" text-anchor="start" font-weight="400">47 45 54 20 2f 20 48 54 54 50 2f 31 2e 31   GET / HTTP/1.1</text>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="64" y="366" font-size="12" fill="#1f2328" text-anchor="start" font-weight="400">0d 0a 48 6f 73 74 3a 20 77 77 77 2e 65 78   ..Host: www.ex</text>
+  <line x1="604" y1="83" x2="630" y2="83" stroke="#57606a" stroke-width="1.5" />
+  <text x="640" y="81" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">Display filter</text>
+  <text x="640" y="100" font-size="13" fill="#57606a" text-anchor="start" font-weight="400">choose what to show</text>
+  <line x1="604" y1="168" x2="630" y2="168" stroke="#57606a" stroke-width="1.5" />
+  <text x="640" y="166" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">1. Packet list</text>
+  <text x="640" y="185" font-size="13" fill="#57606a" text-anchor="start" font-weight="400">one line per packet</text>
+  <line x1="604" y1="279" x2="630" y2="279" stroke="#57606a" stroke-width="1.5" />
+  <text x="640" y="277" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">2. Packet details</text>
+  <text x="640" y="296" font-size="13" fill="#57606a" text-anchor="start" font-weight="400">one line per layer: click to open</text>
+  <line x1="604" y1="352" x2="630" y2="352" stroke="#57606a" stroke-width="1.5" />
+  <text x="640" y="350" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">3. Raw bytes</text>
+  <text x="640" y="369" font-size="13" fill="#57606a" text-anchor="start" font-weight="400">exactly what was on the wire</text>
+</svg>

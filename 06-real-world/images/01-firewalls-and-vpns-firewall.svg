@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 282" width="920" height="282" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">A firewall checks each packet against its rules</title>
+  <desc id="d">Traffic from the internet reaches a firewall that allows port 443 and replies, and denies everything else. Web visitors reach the web server, and nobody outside reaches the database.</desc>
+  <rect x="0.5" y="0.5" width="919" height="281" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">A firewall checks each packet against its rules</text>
+  <rect x="50.0" y="125.0" width="120" height="50" rx="8" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="110" y="155" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Internet</text>
+  <rect x="330" y="62" width="220" height="196" rx="10" fill="#f6f8fa" stroke="#afb8c1" stroke-width="2"/>
+  <text x="440" y="88" font-size="16" fill="#1f2328" text-anchor="middle" font-weight="700">Firewall</text>
+  <rect x="346" y="102" width="188" height="38" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="440" y="126" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Allow: port 443</text>
+  <rect x="346" y="150" width="188" height="38" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="440" y="174" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Allow: replies</text>
+  <rect x="346" y="198" width="188" height="38" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="440" y="222" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Deny: everything else</text>
+  <rect x="725.0" y="85.0" width="150" height="50" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="800" y="108" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Web server</text>
+  <text x="800" y="125" font-size="11" fill="#57606a" text-anchor="middle" font-weight="400">port 443</text>
+  <rect x="725.0" y="190.0" width="150" height="50" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="800" y="213" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Database</text>
+  <text x="800" y="230" font-size="11" fill="#57606a" text-anchor="middle" font-weight="400">port 5432</text>
+  <path d="M172 140 C240 140 250 121 326 121" fill="none" stroke="#15803d" stroke-width="2"/>
+  <path d="M552 121 H720 m-8 -5 l8 5 l-8 5" fill="none" stroke="#15803d" stroke-width="2"/>
+  <text x="637" y="110" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">web visitors get in</text>
+  <path d="M172 160 C240 160 250 217 326 217" fill="none" stroke="#b91c1c" stroke-width="2"/>
+  <text x="637" y="212" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">nobody outside reaches</text>
+  <text x="637" y="228" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">the database</text>
+</svg>

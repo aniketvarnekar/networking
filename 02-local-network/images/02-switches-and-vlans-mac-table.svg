@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 312" width="920" height="312" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">A switch and its MAC address table</title>
+  <desc id="d">A switch with four numbered ports. Laptop A is on port 1, printer B on port 2, TV C on port 3 and router D on port 4. The table lists each MAC address with its port.</desc>
+  <rect x="0.5" y="0.5" width="919" height="311" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">A switch and its MAC address table</text>
+  <rect x="90" y="150" width="420" height="64" rx="10" fill="#f6f8fa" stroke="#afb8c1" stroke-width="2"/>
+  <text x="300" y="188" font-size="16" fill="#1f2328" text-anchor="middle" font-weight="700">Switch</text>
+  <rect x="115.0" y="70.0" width="110" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="170" y="90" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Laptop</text>
+  <text x="170" y="107" font-size="11" fill="#57606a" text-anchor="middle" font-weight="400">MAC A</text>
+  <line x1="170" y1="114" x2="170" y2="150" stroke="#57606a" stroke-width="1.5" />
+  <rect x="154" y="150" width="32" height="20" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="170" y="165" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="700">1</text>
+  <rect x="375.0" y="70.0" width="110" height="44" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="430" y="90" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Printer</text>
+  <text x="430" y="107" font-size="11" fill="#57606a" text-anchor="middle" font-weight="400">MAC B</text>
+  <line x1="430" y1="114" x2="430" y2="150" stroke="#57606a" stroke-width="1.5" />
+  <rect x="414" y="150" width="32" height="20" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="430" y="165" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="700">2</text>
+  <rect x="115.0" y="250.0" width="110" height="44" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="170" y="270" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">TV</text>
+  <text x="170" y="287" font-size="11" fill="#57606a" text-anchor="middle" font-weight="400">MAC C</text>
+  <line x1="170" y1="214" x2="170" y2="250" stroke="#57606a" stroke-width="1.5" />
+  <rect x="154" y="194" width="32" height="20" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="170" y="209" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="700">3</text>
+  <rect x="375.0" y="250.0" width="110" height="44" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="430" y="270" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Router</text>
+  <text x="430" y="287" font-size="11" fill="#57606a" text-anchor="middle" font-weight="400">MAC D</text>
+  <line x1="430" y1="214" x2="430" y2="250" stroke="#57606a" stroke-width="1.5" />
+  <rect x="414" y="194" width="32" height="20" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="430" y="209" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="700">4</text>
+  <text x="580" y="84" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">What the switch has learned</text>
+  <rect x="580" y="98" width="190" height="36" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <rect x="770" y="98" width="100" height="36" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="675" y="121" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="700">MAC address</text>
+  <text x="820" y="121" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="700">Port</text>
+  <rect x="580" y="134" width="190" height="36" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <rect x="770" y="134" width="100" height="36" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="675" y="157" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">A</text>
+  <text x="820" y="157" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">1</text>
+  <rect x="580" y="170" width="190" height="36" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <rect x="770" y="170" width="100" height="36" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="675" y="193" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">B</text>
+  <text x="820" y="193" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">2</text>
+  <rect x="580" y="206" width="190" height="36" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <rect x="770" y="206" width="100" height="36" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="675" y="229" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">C</text>
+  <text x="820" y="229" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">3</text>
+  <rect x="580" y="242" width="190" height="36" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <rect x="770" y="242" width="100" height="36" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="675" y="265" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">D</text>
+  <text x="820" y="265" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">4</text>
+</svg>

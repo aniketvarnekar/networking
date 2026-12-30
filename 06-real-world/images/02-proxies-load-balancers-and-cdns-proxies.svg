@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 446" width="920" height="446" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Forward proxy and reverse proxy</title>
+  <desc id="d">A forward proxy sits in a company network between laptops and any website. A reverse proxy sits in a website's network between any visitor and the servers.</desc>
+  <rect x="0.5" y="0.5" width="919" height="445" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">Forward proxy and reverse proxy</text>
+  <text x="40" y="72" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">Forward proxy: acts for the clients</text>
+  <rect x="30" y="84" width="450" height="146" rx="12" fill="#f7fbff" stroke="#afb8c1" stroke-dasharray="6 4"/>
+  <text x="110" y="106" font-size="14" fill="#57606a" text-anchor="middle" font-weight="600">Company network</text>
+  <line x1="170" y1="135" x2="300" y2="165" stroke="#57606a" stroke-width="1.5" />
+  <line x1="170" y1="195" x2="300" y2="165" stroke="#57606a" stroke-width="1.5" />
+  <rect x="70.0" y="113.0" width="100" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="120" y="140" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Laptop</text>
+  <rect x="70.0" y="173.0" width="100" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="120" y="200" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Laptop</text>
+  <rect x="300.0" y="143.0" width="150" height="44" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="375" y="163" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Forward proxy</text>
+  <text x="375" y="180" font-size="11" fill="#57606a" text-anchor="middle" font-weight="400">the way out</text>
+  <path d="M452 165 H716 m-8 -5 l8 5 l-8 5" fill="none" stroke="#57606a" stroke-width="2"/>
+  <rect x="720.0" y="143.0" width="150" height="44" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="795" y="170" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Any website</text>
+  <text x="40" y="270" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">Reverse proxy: acts for the servers</text>
+  <rect x="420" y="282" width="470" height="146" rx="12" fill="#f7fdf9" stroke="#afb8c1" stroke-dasharray="6 4"/>
+  <text x="820" y="304" font-size="14" fill="#57606a" text-anchor="middle" font-weight="600">Website's network</text>
+  <rect x="45.0" y="341.0" width="150" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="120" y="368" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Any visitor</text>
+  <path d="M197 363 H426 m-8 -5 l8 5 l-8 5" fill="none" stroke="#57606a" stroke-width="2"/>
+  <line x1="585" y1="363" x2="680" y2="333" stroke="#57606a" stroke-width="1.5" />
+  <line x1="585" y1="363" x2="680" y2="393" stroke="#57606a" stroke-width="1.5" />
+  <rect x="431.0" y="341.0" width="154" height="44" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="508" y="361" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Reverse proxy</text>
+  <text x="508" y="378" font-size="11" fill="#57606a" text-anchor="middle" font-weight="400">the way in</text>
+  <rect x="680.0" y="311.0" width="120" height="44" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="740" y="338" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Server 1</text>
+  <rect x="680.0" y="371.0" width="120" height="44" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="740" y="398" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Server 2</text>
+</svg>

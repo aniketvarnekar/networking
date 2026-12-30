@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 178" width="920" height="178" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">One slow device takes most of the airtime</title>
+  <desc id="d">A bar 1.1 seconds long. The laptop at 300 Mbps uses 0.1 seconds. The old phone at 30 Mbps uses 1 second to send the same amount of data.</desc>
+  <rect x="0.5" y="0.5" width="919" height="177" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">One slow device takes most of the airtime</text>
+  <text x="40" y="58" font-size="14" fill="#57606a" text-anchor="start" font-weight="400">Each device sends the same amount of data: 30 megabits. Only one can use the channel at a time.</text>
+  <rect x="40" y="80" width="76.4" height="54" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <rect x="116.4" y="80" width="763.6" height="54" rx="0" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="78.18181818181819" y="112" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Laptop</text>
+  <text x="498.1818181818182" y="104" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">Old phone</text>
+  <text x="498.1818181818182" y="123" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">30 Mbps: needs 1 second</text>
+  <text x="40" y="156" font-size="13" fill="#57606a" text-anchor="start" font-weight="400">300 Mbps: needs 0.1 s</text>
+  <text x="880" y="156" font-size="13" fill="#57606a" text-anchor="end" font-weight="400">finished after 1.1 s</text>
+</svg>

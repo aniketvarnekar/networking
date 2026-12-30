@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Which tool looks at which layer?</title>
+  <desc id="d">Application: curl, dig, nslookup. Transport: nc, ss, lsof. Internet: ping, traceroute, ip route. Link: ifconfig, ip link, arp. tcpdump and Wireshark see all four.</desc>
+  <rect x="0.5" y="0.5" width="919" height="349" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">Which tool looks at which layer?</text>
+  <rect x="40" y="62" width="150" height="50" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="115" y="93" font-size="16" fill="#1f2328" text-anchor="middle" font-weight="700">Application</text>
+  <rect x="206" y="62" width="114" height="50" rx="6" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="263" y="93" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">curl</text>
+  <rect x="328" y="62" width="114" height="50" rx="6" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="385" y="93" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">dig</text>
+  <rect x="450" y="62" width="114" height="50" rx="6" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="507" y="93" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">nslookup</text>
+  <text x="588" y="93" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400">Does the service give the right answer?</text>
+  <rect x="40" y="124" width="150" height="50" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="115" y="155" font-size="16" fill="#1f2328" text-anchor="middle" font-weight="700">Transport</text>
+  <rect x="206" y="124" width="114" height="50" rx="6" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="263" y="155" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">nc</text>
+  <rect x="328" y="124" width="114" height="50" rx="6" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="385" y="155" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">ss</text>
+  <rect x="450" y="124" width="114" height="50" rx="6" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="507" y="155" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">lsof</text>
+  <text x="588" y="155" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400">Is the port open? Who is listening?</text>
+  <rect x="40" y="186" width="150" height="50" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="115" y="217" font-size="16" fill="#1f2328" text-anchor="middle" font-weight="700">Internet</text>
+  <rect x="206" y="186" width="114" height="50" rx="6" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="263" y="217" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">ping</text>
+  <rect x="328" y="186" width="114" height="50" rx="6" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="385" y="217" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">traceroute</text>
+  <rect x="450" y="186" width="114" height="50" rx="6" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="507" y="217" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">ip route</text>
+  <text x="588" y="217" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400">Can I reach it? Which way?</text>
+  <rect x="40" y="248" width="150" height="50" rx="6" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="115" y="279" font-size="16" fill="#1f2328" text-anchor="middle" font-weight="700">Link</text>
+  <rect x="206" y="248" width="114" height="50" rx="6" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="263" y="279" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">ifconfig</text>
+  <rect x="328" y="248" width="114" height="50" rx="6" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="385" y="279" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">ip link</text>
+  <rect x="450" y="248" width="114" height="50" rx="6" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="507" y="279" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">arp</text>
+  <text x="588" y="279" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400">Am I connected to the local network?</text>
+  <path d="M20 306 V66 m-5 8 l5 -8 l5 8" fill="none" stroke="#57606a" stroke-width="1.5"/>
+  <text x="460" y="330" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">tcpdump and Wireshark can see all four layers at once.</text>
+</svg>

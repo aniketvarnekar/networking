@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Where the first 200 milliseconds go</title>
+  <desc id="d">A timeline. DNS takes 0 to 20 ms, TCP 20 to 70 ms, TLS 70 to 120 ms, the HTTP round trip 120 to 170 ms, and server thinking time the last 30 ms, up to 200 ms.</desc>
+  <rect x="0.5" y="0.5" width="919" height="339" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">Where the first 200 milliseconds go</text>
+  <text x="40" y="58" font-size="14" fill="#57606a" text-anchor="start" font-weight="400">Example only: a DNS lookup of 20 ms, a server 50 ms away and back, and 30 ms of thinking time.</text>
+  <line x1="150.0" y1="84" x2="150.0" y2="300" stroke="#d0d7de" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="150.0" y="320" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">0 ms</text>
+  <line x1="330.0" y1="84" x2="330.0" y2="300" stroke="#d0d7de" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="330.0" y="320" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">50 ms</text>
+  <line x1="510.0" y1="84" x2="510.0" y2="300" stroke="#d0d7de" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="510.0" y="320" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">100 ms</text>
+  <line x1="690.0" y1="84" x2="690.0" y2="300" stroke="#d0d7de" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="690.0" y="320" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">150 ms</text>
+  <line x1="870.0" y1="84" x2="870.0" y2="300" stroke="#d0d7de" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="870.0" y="320" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">200 ms</text>
+  <text x="130" y="113" font-size="15" fill="#1f2328" text-anchor="end" font-weight="700">DNS</text>
+  <rect x="150.0" y="92" width="72.0" height="32" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="186.0" y="113" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">20 ms</text>
+  <text x="130" y="154" font-size="15" fill="#1f2328" text-anchor="end" font-weight="700">TCP</text>
+  <rect x="222.0" y="133" width="180.0" height="32" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="312.0" y="154" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">50 ms: one round trip</text>
+  <text x="130" y="195" font-size="15" fill="#1f2328" text-anchor="end" font-weight="700">TLS</text>
+  <rect x="402.0" y="174" width="180.0" height="32" rx="4" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="492.0" y="195" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">50 ms: one round trip</text>
+  <text x="130" y="236" font-size="15" fill="#1f2328" text-anchor="end" font-weight="700">HTTP</text>
+  <rect x="582.0" y="215" width="180.0" height="32" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="672.0" y="236" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">50 ms: one round trip</text>
+  <text x="130" y="277" font-size="15" fill="#1f2328" text-anchor="end" font-weight="700">Server</text>
+  <rect x="762.0" y="256" width="108.0" height="32" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="816.0" y="277" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">30 ms</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 222" width="920" height="222" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">The journey of an email</title>
+  <desc id="d">Asha's app sends to her mail server with SMTP. Her server sends to Ben's mail server with SMTP on port 25. Ben's app fetches the message with IMAP on port 993.</desc>
+  <rect x="0.5" y="0.5" width="919" height="221" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">The journey of an email</text>
+  <rect x="35.0" y="82.0" width="160" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="115" y="108" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Asha's app</text>
+  <text x="115" y="125" font-size="11" fill="#57606a" text-anchor="middle" font-weight="400">asha@example.com</text>
+  <rect x="265.0" y="82.0" width="160" height="56" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="345" y="108" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Asha's mail server</text>
+  <text x="345" y="125" font-size="11" fill="#57606a" text-anchor="middle" font-weight="400">example.com</text>
+  <rect x="495.0" y="82.0" width="160" height="56" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="575" y="108" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Ben's mail server</text>
+  <text x="575" y="125" font-size="11" fill="#57606a" text-anchor="middle" font-weight="400">example.org</text>
+  <rect x="725.0" y="82.0" width="160" height="56" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="805" y="108" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Ben's app</text>
+  <text x="805" y="125" font-size="11" fill="#57606a" text-anchor="middle" font-weight="400">ben@example.org</text>
+  <path d="M198 110 H260 m-8 -5 l8 5 l-8 5" fill="none" stroke="#57606a" stroke-width="2"/>
+  <text x="230.0" y="70" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="700">SMTP</text>
+  <text x="230.0" y="166" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">port 587 or 465</text>
+  <path d="M428 110 H490 m-8 -5 l8 5 l-8 5" fill="none" stroke="#57606a" stroke-width="2"/>
+  <text x="460.0" y="70" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="700">SMTP</text>
+  <text x="460.0" y="166" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">port 25</text>
+  <path d="M722 110 H660 m8 -5 l-8 5 l8 5" fill="none" stroke="#57606a" stroke-width="2"/>
+  <text x="690.0" y="70" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="700">IMAP</text>
+  <text x="690.0" y="166" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">port 993</text>
+  <text x="460" y="200" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">SMTP pushes mail along. With IMAP, Ben's app connects to his server to fetch it.</text>
+</svg>

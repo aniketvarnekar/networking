@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 246" width="920" height="246" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Where attacks happen along the way</title>
+  <desc id="d">You: phishing and stolen passwords. Local Wi-Fi: false hotspots and ARP spoofing. DNS: false answers and stolen domains. The internet: eavesdropping and tampering. Server: flooding, port scans and password guessing.</desc>
+  <rect x="0.5" y="0.5" width="919" height="245" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">Where attacks happen along the way</text>
+  <rect x="35.0" y="68.0" width="130" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="100" y="95" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">You</text>
+  <line x1="165" y1="90" x2="215" y2="90" stroke="#57606a" stroke-width="1.5" />
+  <rect x="215.0" y="68.0" width="130" height="44" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="280" y="95" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Local Wi-Fi</text>
+  <line x1="345" y1="90" x2="395" y2="90" stroke="#57606a" stroke-width="1.5" />
+  <rect x="395.0" y="68.0" width="130" height="44" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="460" y="95" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">DNS</text>
+  <line x1="525" y1="90" x2="575" y2="90" stroke="#57606a" stroke-width="1.5" />
+  <rect x="575.0" y="68.0" width="130" height="44" rx="8" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="640" y="95" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">The internet</text>
+  <line x1="705" y1="90" x2="755" y2="90" stroke="#57606a" stroke-width="1.5" />
+  <rect x="755.0" y="68.0" width="130" height="44" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="820" y="95" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Server</text>
+  <path d="M100 114 v18 m-5 -6 l5 6 l5 -6" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <rect x="20" y="138" width="160" height="64" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="100" y="162" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">Phishing</text>
+  <text x="100" y="184" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">Stolen passwords</text>
+  <path d="M280 114 v18 m-5 -6 l5 6 l5 -6" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <rect x="200" y="138" width="160" height="64" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="280" y="162" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">False hotspots</text>
+  <text x="280" y="184" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">ARP spoofing</text>
+  <path d="M460 114 v18 m-5 -6 l5 6 l5 -6" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <rect x="380" y="138" width="160" height="64" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="460" y="162" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">False answers</text>
+  <text x="460" y="184" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">Stolen domains</text>
+  <path d="M640 114 v18 m-5 -6 l5 6 l5 -6" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <rect x="560" y="138" width="160" height="64" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="640" y="162" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">Eavesdropping</text>
+  <text x="640" y="184" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">Tampering</text>
+  <path d="M820 114 v18 m-5 -6 l5 6 l5 -6" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <rect x="740" y="138" width="160" height="86" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="820" y="162" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">Flooding (DDoS)</text>
+  <text x="820" y="184" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">Port scans</text>
+  <text x="820" y="206" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">Password guessing</text>
+</svg>

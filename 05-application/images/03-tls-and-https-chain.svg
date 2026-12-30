@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 234" width="920" height="234" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">The chain of trust</title>
+  <desc id="d">A root certificate authority signs an intermediate, which signs the certificate for www.example.com. The browser checks each signature back to the root.</desc>
+  <rect x="0.5" y="0.5" width="919" height="233" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">The chain of trust</text>
+  <rect x="40" y="70" width="220" height="90" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+  <text x="150" y="100" font-size="16" fill="#1f2328" text-anchor="middle" font-weight="700">Root CA</text>
+  <text x="150" y="124" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">already trusted by</text>
+  <text x="150" y="142" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">your device</text>
+  <rect x="350" y="70" width="220" height="90" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="460" y="100" font-size="16" fill="#1f2328" text-anchor="middle" font-weight="700">Intermediate CA</text>
+  <text x="460" y="124" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">does the everyday</text>
+  <text x="460" y="142" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">signing</text>
+  <rect x="660" y="70" width="220" height="90" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="770" y="100" font-size="16" fill="#1f2328" text-anchor="middle" font-weight="700">www.example.com</text>
+  <text x="770" y="124" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">the website's own</text>
+  <text x="770" y="142" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">certificate</text>
+  <path d="M262 115 H346 m-8 -5 l8 5 l-8 5" fill="none" stroke="#57606a" stroke-width="2"/>
+  <text x="305.0" y="104" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">signs</text>
+  <path d="M572 115 H656 m-8 -5 l8 5 l-8 5" fill="none" stroke="#57606a" stroke-width="2"/>
+  <text x="615.0" y="104" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">signs</text>
+  <path d="M770 190 H152 m8 -5 l-8 5 l8 5" fill="none" stroke="#57606a" stroke-width="2"/>
+  <text x="460" y="214" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">Your browser checks each signature, back to a root it already trusts</text>
+</svg>

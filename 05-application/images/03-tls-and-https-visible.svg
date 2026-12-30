@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 314" width="920" height="314" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">What can someone in between see?</title>
+  <desc id="d">With HTTP everything is visible. With HTTPS the IP addresses, amount and timing of data are visible, the website name is usually visible, and the page address, passwords, cookies and content are hidden.</desc>
+  <rect x="0.5" y="0.5" width="919" height="313" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">What can someone in between see?</text>
+  <text x="500" y="72" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="700">With HTTP</text>
+  <text x="740" y="72" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="700">With HTTPS</text>
+  <text x="40" y="111" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400">IP addresses you talk to</text>
+  <rect x="390" y="86" width="220" height="36" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="500" y="109" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">visible</text>
+  <rect x="630" y="86" width="220" height="36" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="740" y="109" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">visible</text>
+  <text x="40" y="153" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400">Website name (example.com)</text>
+  <rect x="390" y="128" width="220" height="36" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="500" y="151" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">visible</text>
+  <rect x="630" y="128" width="220" height="36" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="740" y="151" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">usually visible</text>
+  <text x="40" y="195" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400">How much data, and when</text>
+  <rect x="390" y="170" width="220" height="36" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="500" y="193" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">visible</text>
+  <rect x="630" y="170" width="220" height="36" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="740" y="193" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">visible</text>
+  <text x="40" y="237" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400">Page address (/health/results)</text>
+  <rect x="390" y="212" width="220" height="36" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="500" y="235" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">visible</text>
+  <rect x="630" y="212" width="220" height="36" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="740" y="235" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">hidden</text>
+  <text x="40" y="279" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400">Passwords, cookies and page content</text>
+  <rect x="390" y="254" width="220" height="36" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="500" y="277" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">visible</text>
+  <rect x="630" y="254" width="220" height="36" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="740" y="277" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">hidden</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 232" width="920" height="232" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">A domain name is read from right to left</title>
+  <desc id="d">The name www.example.com followed by a final dot for the root. Reading from right to left: root, top-level domain com, domain example, host www.</desc>
+  <rect x="0.5" y="0.5" width="919" height="231" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">A domain name is read from right to left</text>
+  <rect x="130" y="64" width="150" height="54" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="205.0" y="99" font-size="22" fill="#1f2328" text-anchor="middle" font-weight="600">www</text>
+  <text x="205.0" y="142" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="700">Host</text>
+  <text x="205.0" y="162" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">4. one machine or service</text>
+  <rect x="300" y="64" width="220" height="54" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="410.0" y="99" font-size="22" fill="#1f2328" text-anchor="middle" font-weight="600">example</text>
+  <text x="410.0" y="142" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="700">Domain</text>
+  <text x="410.0" y="162" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">3. registered by someone</text>
+  <rect x="540" y="64" width="130" height="54" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="605.0" y="99" font-size="22" fill="#1f2328" text-anchor="middle" font-weight="600">com</text>
+  <text x="605.0" y="142" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="700">Top-level domain</text>
+  <text x="605.0" y="162" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">2. run by a registry</text>
+  <rect x="690" y="64" width="90" height="54" rx="4" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="735.0" y="99" font-size="22" fill="#1f2328" text-anchor="middle" font-weight="600">.</text>
+  <text x="735.0" y="142" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="700">Root</text>
+  <text x="735.0" y="162" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">1. start here</text>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="290" y="100" font-size="24" fill="#1f2328" text-anchor="middle" font-weight="600">.</text>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="530" y="100" font-size="24" fill="#1f2328" text-anchor="middle" font-weight="600">.</text>
+  <path d="M780 188 H132 m8 -5 l-8 5 l8 5" fill="none" stroke="#57606a" stroke-width="2"/>
+  <text x="455" y="212" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">The last dot is usually left out, but it is always there.</text>
+</svg>

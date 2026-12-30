@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 346" width="920" height="346" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Polling compared with a WebSocket</title>
+  <desc id="d">With polling, the browser keeps asking and usually gets the answer no. With a WebSocket, the connection stays open and either side can send at any time.</desc>
+  <rect x="0.5" y="0.5" width="919" height="345" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">Asking again and again, or staying connected</text>
+  <text x="220" y="70" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="700">Polling with HTTP</text>
+  <text x="60" y="94" font-size="13" fill="#57606a" text-anchor="middle" font-weight="600">Browser</text>
+  <line x1="60" y1="102" x2="60" y2="322" stroke="#afb8c1" stroke-width="2" />
+  <text x="380" y="94" font-size="13" fill="#57606a" text-anchor="middle" font-weight="600">Server</text>
+  <line x1="380" y1="102" x2="380" y2="322" stroke="#afb8c1" stroke-width="2" />
+  <text x="680" y="70" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="700">WebSocket</text>
+  <text x="520" y="94" font-size="13" fill="#57606a" text-anchor="middle" font-weight="600">Browser</text>
+  <line x1="520" y1="102" x2="520" y2="322" stroke="#afb8c1" stroke-width="2" />
+  <text x="840" y="94" font-size="13" fill="#57606a" text-anchor="middle" font-weight="600">Server</text>
+  <line x1="840" y1="102" x2="840" y2="322" stroke="#afb8c1" stroke-width="2" />
+  <path d="M60 130 H378 m-8 -5 l8 5 l-8 5" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="220" y="124" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">Anything new?</text>
+  <path d="M380 158 H62 m8 -5 l-8 5 l8 5" fill="none" stroke="#afb8c1" stroke-width="2"/>
+  <text x="220" y="152" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">No</text>
+  <path d="M60 196 H378 m-8 -5 l8 5 l-8 5" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="220" y="190" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">Anything new?</text>
+  <path d="M380 224 H62 m8 -5 l-8 5 l8 5" fill="none" stroke="#afb8c1" stroke-width="2"/>
+  <text x="220" y="218" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">No</text>
+  <path d="M60 262 H378 m-8 -5 l8 5 l-8 5" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="220" y="256" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">Anything new?</text>
+  <path d="M380 290 H62 m8 -5 l-8 5 l8 5" fill="none" stroke="#15803d" stroke-width="2"/>
+  <text x="220" y="284" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">Yes: "Hi!"</text>
+  <path d="M520 130 H838 m-8 -5 l8 5 l-8 5" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="680" y="124" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">Let us switch to WebSocket</text>
+  <path d="M840 158 H522 m8 -5 l-8 5 l8 5" fill="none" stroke="#15803d" stroke-width="2"/>
+  <text x="680" y="152" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">OK</text>
+  <path d="M840 214 H522 m8 -5 l-8 5 l8 5" fill="none" stroke="#15803d" stroke-width="2"/>
+  <text x="680" y="208" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">"Hi!"</text>
+  <path d="M520 242 H838 m-8 -5 l8 5 l-8 5" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="680" y="236" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">"Hello!"</text>
+  <path d="M840 290 H522 m8 -5 l-8 5 l8 5" fill="none" stroke="#15803d" stroke-width="2"/>
+  <text x="680" y="284" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">"How are you?"</text>
+</svg>

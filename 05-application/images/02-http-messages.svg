@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 290" width="920" height="290" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">An HTTP request and its response</title>
+  <desc id="d">The request has a request line and headers, with no body. The response has a status line, headers and a body containing the page.</desc>
+  <rect x="0.5" y="0.5" width="919" height="289" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">An HTTP request and its response</text>
+  <text x="40" y="68" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">Request (browser to server)</text>
+  <rect x="40" y="82" width="400" height="38" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="52" y="105" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400">GET /notes/page.html HTTP/1.1</text>
+  <text x="430" y="111" font-size="12" fill="#57606a" text-anchor="end" font-weight="600">request line</text>
+  <rect x="40" y="126" width="400" height="82" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="52" y="149" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400">Host: www.example.com</text>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="52" y="171" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400">User-Agent: Mozilla/5.0 ...</text>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="52" y="193" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400">Accept: text/html</text>
+  <text x="430" y="199" font-size="12" fill="#57606a" text-anchor="end" font-weight="600">headers</text>
+  <rect x="40" y="214" width="400" height="38" rx="4" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="52" y="237" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400"> </text>
+  <text x="430" y="243" font-size="12" fill="#57606a" text-anchor="end" font-weight="600">no body</text>
+  <text x="480" y="68" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">Response (server to browser)</text>
+  <rect x="480" y="82" width="400" height="38" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="492" y="105" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400">HTTP/1.1 200 OK</text>
+  <text x="870" y="111" font-size="12" fill="#57606a" text-anchor="end" font-weight="600">status line</text>
+  <rect x="480" y="126" width="400" height="82" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="492" y="149" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400">Content-Type: text/html</text>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="492" y="171" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400">Content-Length: 1256</text>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="492" y="193" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400">Cache-Control: max-age=3600</text>
+  <text x="870" y="199" font-size="12" fill="#57606a" text-anchor="end" font-weight="600">headers</text>
+  <rect x="480" y="214" width="400" height="60" rx="4" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="492" y="237" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400">&lt;!doctype html></text>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="492" y="259" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400">&lt;html> ... &lt;/html></text>
+  <text x="870" y="265" font-size="12" fill="#57606a" text-anchor="end" font-weight="600">body</text>
+</svg>

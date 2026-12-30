@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 346" width="920" height="346" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">From your home network to a server</title>
+  <desc id="d">A home network with a laptop, phone and TV joined to a router. The router connects to an internet provider, which connects through several routers to a data centre containing a web server and a database.</desc>
+  <rect x="0.5" y="0.5" width="919" height="345" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">From your home network to a server</text>
+  <rect x="30" y="62" width="270" height="262" rx="12" fill="#f7fbff" stroke="#afb8c1" stroke-dasharray="6 4"/>
+  <text x="165.0" y="88" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="700">Your home</text>
+  <text x="165.0" y="106" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">a local network (LAN)</text>
+  <rect x="325" y="62" width="300" height="262" rx="12" fill="#fbfaff" stroke="#afb8c1" stroke-dasharray="6 4"/>
+  <text x="475.0" y="88" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="700">The internet</text>
+  <text x="475.0" y="106" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">many networks joined together</text>
+  <rect x="650" y="62" width="240" height="262" rx="12" fill="#f7fdf9" stroke="#afb8c1" stroke-dasharray="6 4"/>
+  <text x="770.0" y="88" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="700">Data centre</text>
+  <text x="770.0" y="106" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">another local network</text>
+  <line x1="126" y1="145" x2="196" y2="205" stroke="#57606a" stroke-width="1.5" />
+  <line x1="126" y1="205" x2="196" y2="205" stroke="#57606a" stroke-width="1.5" />
+  <line x1="126" y1="265" x2="196" y2="205" stroke="#57606a" stroke-width="1.5" />
+  <line x1="272" y1="205" x2="350" y2="205" stroke="#57606a" stroke-width="1.5" />
+  <line x1="446" y1="205" x2="484" y2="155" stroke="#57606a" stroke-width="1.5" />
+  <line x1="446" y1="205" x2="484" y2="265" stroke="#57606a" stroke-width="1.5" />
+  <line x1="580" y1="155" x2="672" y2="205" stroke="#57606a" stroke-width="1.5" />
+  <line x1="580" y1="265" x2="672" y2="205" stroke="#57606a" stroke-width="1.5" />
+  <line x1="532" y1="177" x2="532" y2="243" stroke="#57606a" stroke-width="1.5" />
+  <line x1="752" y1="205" x2="786" y2="155" stroke="#57606a" stroke-width="1.5" />
+  <line x1="752" y1="205" x2="786" y2="265" stroke="#57606a" stroke-width="1.5" />
+  <rect x="42.0" y="123" width="84" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="84" y="150" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Laptop</text>
+  <rect x="42.0" y="183" width="84" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="84" y="210" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Phone</text>
+  <rect x="42.0" y="243" width="84" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="84" y="270" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">TV</text>
+  <rect x="196.0" y="183" width="76" height="44" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="234" y="210" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Router</text>
+  <rect x="350.0" y="183" width="96" height="44" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="398" y="210" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Your ISP</text>
+  <rect x="484.0" y="133" width="96" height="44" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="532" y="160" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Router</text>
+  <rect x="484.0" y="243" width="96" height="44" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="532" y="270" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Router</text>
+  <rect x="672.0" y="183" width="80" height="44" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="712" y="210" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Router</text>
+  <rect x="786.0" y="133" width="92" height="44" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="832" y="160" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Web server</text>
+  <rect x="786.0" y="243" width="92" height="44" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="832" y="270" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Database</text>
+</svg>

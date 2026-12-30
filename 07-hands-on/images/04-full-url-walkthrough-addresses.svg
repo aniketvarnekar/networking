@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 376" width="920" height="376" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">The same request at three points on its way</title>
+  <desc id="d">MAC addresses differ at each point. The source IP and port change from 192.168.1.20 port 52814 to 198.51.100.7 port 40001 at the router. The destination stays 203.0.113.80 port 443.</desc>
+  <rect x="0.5" y="0.5" width="919" height="375" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">The same request at three points on its way</text>
+  <rect x="160" y="56" width="235" height="50" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="277" y="78" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="700">On your Wi-Fi</text>
+  <text x="277" y="96" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">laptop to router</text>
+  <rect x="405" y="56" width="235" height="50" rx="6" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="522" y="78" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="700">On the internet</text>
+  <text x="522" y="96" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">somewhere in between</text>
+  <rect x="650" y="56" width="235" height="50" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="767" y="78" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="700">In the data centre</text>
+  <text x="767" y="96" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">last router to server</text>
+  <text x="145" y="134" font-size="14" fill="#1f2328" text-anchor="end" font-weight="600">From MAC</text>
+  <rect x="160" y="112" width="235" height="32" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+  <text x="277" y="133" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">your laptop</text>
+  <rect x="405" y="112" width="235" height="32" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+  <text x="522" y="133" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">one router</text>
+  <rect x="650" y="112" width="235" height="32" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+  <text x="767" y="133" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">last router</text>
+  <text x="145" y="170" font-size="14" fill="#1f2328" text-anchor="end" font-weight="600">To MAC</text>
+  <rect x="160" y="148" width="235" height="32" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+  <text x="277" y="169" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">your router</text>
+  <rect x="405" y="148" width="235" height="32" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+  <text x="522" y="169" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">the next router</text>
+  <rect x="650" y="148" width="235" height="32" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+  <text x="767" y="169" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">the web server</text>
+  <text x="145" y="206" font-size="14" fill="#1f2328" text-anchor="end" font-weight="600">From IP</text>
+  <rect x="160" y="184" width="235" height="32" rx="4" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.2"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="277" y="205" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">192.168.1.20</text>
+  <rect x="405" y="184" width="235" height="32" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="522" y="205" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">198.51.100.7</text>
+  <rect x="650" y="184" width="235" height="32" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="767" y="205" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">198.51.100.7</text>
+  <text x="145" y="242" font-size="14" fill="#1f2328" text-anchor="end" font-weight="600">To IP</text>
+  <rect x="160" y="220" width="235" height="32" rx="4" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.2"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="277" y="241" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">203.0.113.80</text>
+  <rect x="405" y="220" width="235" height="32" rx="4" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.2"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="522" y="241" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">203.0.113.80</text>
+  <rect x="650" y="220" width="235" height="32" rx="4" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.2"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="767" y="241" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">203.0.113.80</text>
+  <text x="145" y="278" font-size="14" fill="#1f2328" text-anchor="end" font-weight="600">From port</text>
+  <rect x="160" y="256" width="235" height="32" rx="4" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.2"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="277" y="277" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">52814</text>
+  <rect x="405" y="256" width="235" height="32" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="522" y="277" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">40001</text>
+  <rect x="650" y="256" width="235" height="32" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="767" y="277" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">40001</text>
+  <text x="145" y="314" font-size="14" fill="#1f2328" text-anchor="end" font-weight="600">To port</text>
+  <rect x="160" y="292" width="235" height="32" rx="4" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.2"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="277" y="313" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">443</text>
+  <rect x="405" y="292" width="235" height="32" rx="4" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.2"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="522" y="313" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">443</text>
+  <rect x="650" y="292" width="235" height="32" rx="4" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.2"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="767" y="313" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">443</text>
+  <rect x="160" y="340" width="16" height="16" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+  <text x="184" y="353" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400">MAC addresses change at every hop. NAT changes your address and port once, at your router.</text>
+</svg>

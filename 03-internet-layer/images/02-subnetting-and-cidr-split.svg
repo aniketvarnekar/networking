@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 264" width="920" height="264" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Splitting one /24 into four /26 networks</title>
+  <desc id="d">192.168.1.0/24 is split into four networks starting at 0, 64, 128 and 192, each with 62 usable addresses.</desc>
+  <rect x="0.5" y="0.5" width="919" height="263" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">Splitting one /24 into four /26 networks</text>
+  <rect x="40" y="60" width="840" height="46" rx="4" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="460" y="88" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">192.168.1.0/24: addresses 0 to 255</text>
+  <path d="M145 110 v14 m-5 -6 l5 6 l5 -6" fill="none" stroke="#57606a" stroke-width="1.5"/>
+  <rect x="40" y="130" width="210" height="112" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="145" y="156" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="700">Staff</text>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="145" y="180" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">192.168.1.0/26</text>
+  <text x="145" y="204" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">devices: 1 to 62</text>
+  <text x="145" y="226" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">broadcast: 63</text>
+  <path d="M355 110 v14 m-5 -6 l5 6 l5 -6" fill="none" stroke="#57606a" stroke-width="1.5"/>
+  <rect x="250" y="130" width="210" height="112" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="355" y="156" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="700">Guests</text>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="355" y="180" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">192.168.1.64/26</text>
+  <text x="355" y="204" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">devices: 65 to 126</text>
+  <text x="355" y="226" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">broadcast: 127</text>
+  <path d="M565 110 v14 m-5 -6 l5 6 l5 -6" fill="none" stroke="#57606a" stroke-width="1.5"/>
+  <rect x="460" y="130" width="210" height="112" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="565" y="156" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="700">Cameras</text>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="565" y="180" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">192.168.1.128/26</text>
+  <text x="565" y="204" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">devices: 129 to 190</text>
+  <text x="565" y="226" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">broadcast: 191</text>
+  <path d="M775 110 v14 m-5 -6 l5 6 l5 -6" fill="none" stroke="#57606a" stroke-width="1.5"/>
+  <rect x="670" y="130" width="210" height="112" rx="4" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="775" y="156" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="700">Spare</text>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="775" y="180" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">192.168.1.192/26</text>
+  <text x="775" y="204" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="400">devices: 193 to 254</text>
+  <text x="775" y="226" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">broadcast: 255</text>
+</svg>

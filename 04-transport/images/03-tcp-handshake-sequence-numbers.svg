@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 410" width="920" height="410" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Sequence numbers in each direction</title>
+  <desc id="d">Two strips of numbered bytes. Client to server: SYN is 1000, the 75-byte request is 1001 to 1075, FIN is 1076. Server to client: SYN is 5000, the 800-byte response is 5001 to 5800, FIN is 5801.</desc>
+  <rect x="0.5" y="0.5" width="919" height="409" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">Each side numbers its own bytes</text>
+  <text x="40" y="58" font-size="14" fill="#57606a" text-anchor="start" font-weight="400">SYN and FIN carry no data, but each still uses up one number. Widths are not to scale.</text>
+  <text x="40" y="100" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">Client to server</text>
+  <rect x="40" y="114" width="130" height="50" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="105.0" y="145" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">SYN</text>
+  <text x="105.0" y="184" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">1000</text>
+  <rect x="170" y="114" width="580" height="50" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="460.0" y="145" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">HTTP request: 75 bytes</text>
+  <text x="460.0" y="184" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">1001 to 1075</text>
+  <rect x="750" y="114" width="130" height="50" rx="0" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="815.0" y="145" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">FIN</text>
+  <text x="815.0" y="184" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">1076</text>
+  <text x="40" y="212" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400">After the SYN the server replies ack=1001. After the request it replies ack=1076. After the FIN, ack=1077.</text>
+  <line x1="40" y1="238" x2="880" y2="238" stroke="#d0d7de"/>
+  <text x="40" y="272" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">Server to client</text>
+  <rect x="40" y="286" width="130" height="50" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="105.0" y="317" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">SYN</text>
+  <text x="105.0" y="356" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">5000</text>
+  <rect x="170" y="286" width="580" height="50" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="460.0" y="317" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">HTTP response: 800 bytes</text>
+  <text x="460.0" y="356" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">5001 to 5800</text>
+  <rect x="750" y="286" width="130" height="50" rx="0" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="815.0" y="317" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">FIN</text>
+  <text x="815.0" y="356" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">5801</text>
+  <text x="40" y="384" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400">After the SYN the client replies ack=5001. After the response it replies ack=5801. After the FIN, ack=5802.</text>
+</svg>

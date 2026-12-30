@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">What happens when packet 3 is lost?</title>
+  <desc id="d">With UDP, packet 3 is missing but the rest arrive on time. With TCP, packets 3 to 6 are all delivered late, after packet 3 has been sent again.</desc>
+  <rect x="0.5" y="0.5" width="919" height="299" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">What happens when packet 3 is lost?</text>
+  <text x="40" y="58" font-size="14" fill="#57606a" text-anchor="start" font-weight="400">Each box shows when the app receives that piece of a voice call.</text>
+  <text x="40" y="107" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">UDP</text>
+  <rect x="110" y="80" width="90" height="42" rx="4" fill="none" stroke="#d0d7de" stroke-dasharray="3 3"/>
+  <rect x="206" y="80" width="90" height="42" rx="4" fill="none" stroke="#d0d7de" stroke-dasharray="3 3"/>
+  <rect x="302" y="80" width="90" height="42" rx="4" fill="none" stroke="#d0d7de" stroke-dasharray="3 3"/>
+  <rect x="398" y="80" width="90" height="42" rx="4" fill="none" stroke="#d0d7de" stroke-dasharray="3 3"/>
+  <rect x="494" y="80" width="90" height="42" rx="4" fill="none" stroke="#d0d7de" stroke-dasharray="3 3"/>
+  <rect x="590" y="80" width="90" height="42" rx="4" fill="none" stroke="#d0d7de" stroke-dasharray="3 3"/>
+  <rect x="686" y="80" width="90" height="42" rx="4" fill="none" stroke="#d0d7de" stroke-dasharray="3 3"/>
+  <rect x="782" y="80" width="90" height="42" rx="4" fill="none" stroke="#d0d7de" stroke-dasharray="3 3"/>
+  <rect x="110" y="80" width="90" height="42" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="155" y="107" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">1</text>
+  <rect x="206" y="80" width="90" height="42" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="251" y="107" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">2</text>
+  <rect x="302" y="80" width="90" height="42" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="347" y="107" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">lost</text>
+  <rect x="398" y="80" width="90" height="42" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="443" y="107" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">4</text>
+  <rect x="494" y="80" width="90" height="42" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="539" y="107" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">5</text>
+  <rect x="590" y="80" width="90" height="42" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="635" y="107" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">6</text>
+  <rect x="686" y="80" width="90" height="42" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="731" y="107" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">7</text>
+  <rect x="782" y="80" width="90" height="42" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="827" y="107" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">8</text>
+  <text x="110" y="144" font-size="14" fill="#57606a" text-anchor="start" font-weight="400">One tiny gap, then the call carries on in time.</text>
+  <text x="40" y="197" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">TCP</text>
+  <rect x="110" y="170" width="90" height="42" rx="4" fill="none" stroke="#d0d7de" stroke-dasharray="3 3"/>
+  <rect x="206" y="170" width="90" height="42" rx="4" fill="none" stroke="#d0d7de" stroke-dasharray="3 3"/>
+  <rect x="302" y="170" width="90" height="42" rx="4" fill="none" stroke="#d0d7de" stroke-dasharray="3 3"/>
+  <rect x="398" y="170" width="90" height="42" rx="4" fill="none" stroke="#d0d7de" stroke-dasharray="3 3"/>
+  <rect x="494" y="170" width="90" height="42" rx="4" fill="none" stroke="#d0d7de" stroke-dasharray="3 3"/>
+  <rect x="590" y="170" width="90" height="42" rx="4" fill="none" stroke="#d0d7de" stroke-dasharray="3 3"/>
+  <rect x="686" y="170" width="90" height="42" rx="4" fill="none" stroke="#d0d7de" stroke-dasharray="3 3"/>
+  <rect x="782" y="170" width="90" height="42" rx="4" fill="none" stroke="#d0d7de" stroke-dasharray="3 3"/>
+  <rect x="110" y="170" width="90" height="42" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="155" y="197" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">1</text>
+  <rect x="206" y="170" width="90" height="42" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="251" y="197" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">2</text>
+  <rect x="590" y="170" width="90" height="42" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="635" y="197" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">3 4 5 6</text>
+  <rect x="686" y="170" width="90" height="42" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="731" y="197" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">7</text>
+  <rect x="782" y="170" width="90" height="42" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="827" y="197" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">8</text>
+  <text x="110" y="234" font-size="14" fill="#57606a" text-anchor="start" font-weight="400">4 and 5 arrived on time, but have to wait until 3 has been sent again.</text>
+  <path d="M110 262 H870 m-8 -5 l8 5 l-8 5" fill="none" stroke="#57606a" stroke-width="1.5"/>
+  <text x="490" y="284" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">time</text>
+</svg>

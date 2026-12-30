@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 206" width="920" height="206" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Find the real domain in a link</title>
+  <desc id="d">In https://www.mybank.com.secure-login.example/mybank.com/signin the real domain is secure-login.example. The part www.mybank.com is only a subdomain.</desc>
+  <rect x="0.5" y="0.5" width="919" height="205" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">Find the real domain in a link</text>
+  <text x="40" y="58" font-size="14" fill="#57606a" text-anchor="start" font-weight="400">Look at the host name only. Start at the first single slash and read to the left.</text>
+  <rect x="62" y="82" width="109.6" height="48" rx="4" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="116.8" y="112" font-size="20" fill="#1f2328" text-anchor="middle" font-weight="600">https://</text>
+  <rect x="171.6" y="82" width="195.0" height="48" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="269.1" y="112" font-size="20" fill="#1f2328" text-anchor="middle" font-weight="600">www.mybank.com.</text>
+  <path d="M269.1 134 v14" fill="none" stroke="#57606a" stroke-width="1.5"/>
+  <text x="269.1" y="166" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="400">only a subdomain,</text>
+  <text x="269.1" y="185" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">and anyone can choose it</text>
+  <rect x="366.6" y="82" width="256.0" height="48" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="494.6" y="112" font-size="20" fill="#1f2328" text-anchor="middle" font-weight="600">secure-login.example</text>
+  <path d="M494.6 134 v14" fill="none" stroke="#57606a" stroke-width="1.5"/>
+  <text x="494.6" y="166" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="700">the real domain:</text>
+  <text x="494.6" y="185" font-size="13" fill="#57606a" text-anchor="middle" font-weight="400">this is who you are visiting</text>
+  <rect x="622.6" y="82" width="231.6" height="48" rx="4" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="738.4" y="112" font-size="20" fill="#1f2328" text-anchor="middle" font-weight="600">/mybank.com/signin</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 356" width="920" height="356" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">The IPv4 header</title>
+  <desc id="d">Five rows of 32 bits. Time to live, protocol, source address and destination address are highlighted.</desc>
+  <rect x="0.5" y="0.5" width="919" height="355" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="44" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">The IPv4 header</text>
+  <text x="44" y="58" font-size="14" fill="#57606a" text-anchor="start" font-weight="400">Each row is 32 bits (4 bytes) wide. Coloured fields are the ones to know.</text>
+  <rect x="44" y="76" width="104" height="52" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="96.0" y="99" font-size="15" fill="#57606a" text-anchor="middle" font-weight="400">Version</text>
+  <text x="96.0" y="117" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">4 bits</text>
+  <rect x="148" y="76" width="104" height="52" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="200.0" y="99" font-size="15" fill="#57606a" text-anchor="middle" font-weight="400">Length</text>
+  <text x="200.0" y="117" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">4 bits</text>
+  <rect x="252" y="76" width="208" height="52" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="356.0" y="99" font-size="15" fill="#57606a" text-anchor="middle" font-weight="400">Priority</text>
+  <text x="356.0" y="117" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">8 bits</text>
+  <rect x="460" y="76" width="416" height="52" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="668.0" y="99" font-size="15" fill="#57606a" text-anchor="middle" font-weight="400">Total length</text>
+  <text x="668.0" y="117" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">16 bits</text>
+  <rect x="44" y="128" width="416" height="52" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="252.0" y="151" font-size="15" fill="#57606a" text-anchor="middle" font-weight="400">Identification</text>
+  <text x="252.0" y="169" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">16 bits</text>
+  <rect x="460" y="128" width="416" height="52" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="668.0" y="151" font-size="15" fill="#57606a" text-anchor="middle" font-weight="400">Fragment details</text>
+  <text x="668.0" y="169" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">16 bits</text>
+  <rect x="44" y="180" width="208" height="52" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="148.0" y="203" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">Time to live (TTL)</text>
+  <text x="148.0" y="221" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">8 bits</text>
+  <rect x="252" y="180" width="208" height="52" rx="0" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="356.0" y="203" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">Protocol</text>
+  <text x="356.0" y="221" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">8 bits: TCP, UDP...</text>
+  <rect x="460" y="180" width="416" height="52" rx="0" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+  <text x="668.0" y="203" font-size="15" fill="#57606a" text-anchor="middle" font-weight="400">Header checksum</text>
+  <text x="668.0" y="221" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">16 bits</text>
+  <rect x="44" y="232" width="832" height="52" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="460.0" y="255" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">Source address</text>
+  <text x="460.0" y="273" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">32 bits: who sent it</text>
+  <rect x="44" y="284" width="832" height="52" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="460.0" y="307" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">Destination address</text>
+  <text x="460.0" y="325" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">32 bits: where it is going</text>
+</svg>

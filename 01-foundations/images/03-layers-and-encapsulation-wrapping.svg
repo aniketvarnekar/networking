@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 392" width="920" height="392" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Encapsulation of a web request</title>
+  <desc id="d">A 75-byte HTTP request gains a 20-byte TCP header to make a 95-byte segment, a 20-byte IP header to make a 115-byte packet, and a 14-byte Ethernet header with a 4-byte check at the end to make a 133-byte frame.</desc>
+  <rect x="0.5" y="0.5" width="919" height="391" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="36" font-size="20" fill="#1f2328" text-anchor="start" font-weight="700">Each layer wraps the one above it</text>
+  <text x="40" y="58" font-size="14" fill="#57606a" text-anchor="start" font-weight="400">Sending a 75-byte web request. Widths are not to scale.</text>
+  <text x="836" y="58" font-size="13" fill="#57606a" text-anchor="middle" font-weight="600">Total size</text>
+  <text x="40" y="100" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">Application</text>
+  <text x="40" y="119" font-size="13" fill="#57606a" text-anchor="start" font-weight="400">makes a message</text>
+  <rect x="490" y="78" width="210" height="52" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="595.0" y="101" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">HTTP request</text>
+  <text x="595.0" y="119" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">75 bytes</text>
+  <text x="836" y="109" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">75 bytes</text>
+  <path d="M595 134 v16 m-5 -6 l5 6 l5 -6" fill="none" stroke="#57606a" stroke-width="1.5"/>
+  <text x="40" y="178" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">Transport</text>
+  <text x="40" y="197" font-size="13" fill="#57606a" text-anchor="start" font-weight="400">makes a segment</text>
+  <rect x="390" y="156" width="100" height="52" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="440.0" y="179" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">TCP</text>
+  <text x="440.0" y="197" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">20 bytes</text>
+  <rect x="490" y="156" width="210" height="52" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="595.0" y="179" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">HTTP request</text>
+  <text x="595.0" y="197" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">75 bytes</text>
+  <text x="836" y="187" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">95 bytes</text>
+  <path d="M595 212 v16 m-5 -6 l5 6 l5 -6" fill="none" stroke="#57606a" stroke-width="1.5"/>
+  <text x="40" y="256" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">Internet</text>
+  <text x="40" y="275" font-size="13" fill="#57606a" text-anchor="start" font-weight="400">makes a packet</text>
+  <rect x="290" y="234" width="100" height="52" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="340.0" y="257" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">IP</text>
+  <text x="340.0" y="275" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">20 bytes</text>
+  <rect x="390" y="234" width="100" height="52" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="440.0" y="257" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">TCP</text>
+  <text x="440.0" y="275" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">20 bytes</text>
+  <rect x="490" y="234" width="210" height="52" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="595.0" y="257" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">HTTP request</text>
+  <text x="595.0" y="275" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">75 bytes</text>
+  <text x="836" y="265" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">115 bytes</text>
+  <path d="M595 290 v16 m-5 -6 l5 6 l5 -6" fill="none" stroke="#57606a" stroke-width="1.5"/>
+  <text x="40" y="334" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">Link</text>
+  <text x="40" y="353" font-size="13" fill="#57606a" text-anchor="start" font-weight="400">makes a frame</text>
+  <rect x="190" y="312" width="100" height="52" rx="0" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="240.0" y="335" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Ethernet</text>
+  <text x="240.0" y="353" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">14 bytes</text>
+  <rect x="290" y="312" width="100" height="52" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="340.0" y="335" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">IP</text>
+  <text x="340.0" y="353" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">20 bytes</text>
+  <rect x="390" y="312" width="100" height="52" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="440.0" y="335" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">TCP</text>
+  <text x="440.0" y="353" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">20 bytes</text>
+  <rect x="490" y="312" width="210" height="52" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="595.0" y="335" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">HTTP request</text>
+  <text x="595.0" y="353" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">75 bytes</text>
+  <rect x="700" y="312" width="76" height="52" rx="0" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="738.0" y="335" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Check</text>
+  <text x="738.0" y="353" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">4 bytes</text>
+  <text x="836" y="343" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">133 bytes</text>
+</svg>
